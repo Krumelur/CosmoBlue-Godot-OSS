@@ -1,0 +1,43 @@
+# Cosmo Blue – A Space Odor Mystery
+
+Cosmo Blue is a Commodore 64-inspired isometric adventure by René Ruppert, built in Godot with GDScript. After a wild night out, you wake up aboard Orbital Station E-17 wanting coffee. Something you brought home has gone missing, and your quiet Saturday turns into a race to contain an increasingly smelly emergency before the crew returns on Monday.
+
+[Official Steam release](https://store.steampowered.com/app/4244430/Cosmo_Blue_A_Space_Odor_Mystery/) · [Play in your browser on itch.io](https://krumelursoft.itch.io/cosmo-blue)
+
+![Isometric room aboard Orbital Station E-17](media/orbital-station.png)
+
+## Run the game in Godot
+
+1. Clone or download this repository.
+2. In the [Godot](https://godotengine.org/download/) Project Manager, choose **Import** and select `Godot/project.godot`. Use **Godot 4.7**. The project was checked with 4.7.2.
+3. Wait for the first import to finish, then press **F5**.
+
+The game is available in English and German. Click or tap an object to walk up to it, then use an action icon or an inventory item to interact with it. The minigames explain their own controls. If you get stuck, see the spoiler-filled walkthrough in [English](Godot/Walkthrough_en.md) or [German](Godot/Walkthrough_de.md).
+
+## From the C64 to Cosmo Blue
+
+My first computer was a Commodore 64, which arrived in 1986 when I was about ten. I spent hours with it, but I really started programming on a PC XT with CGA graphics that my grandfather gave me for Christmas. I started with BASIC, learned Turbo Pascal at school, and wrote small games in the early 1990s. Seeing 256 colors on VGA for the first time felt like a huge leap.
+
+I kept coming back to the chunky pixels of the games I grew up with. After tinkering with Godot, I started building an isometric adventure around 2020 that felt like it could have existed on the C64. Five years later, I finished it in December 2025. I’m opening the project so other Godot developers can see how the rooms, puzzles, and interactions fit together and borrow ideas for their own games.
+
+## Explore the project
+
+- [`Godot/scenes/ingame_main/`](Godot/scenes/ingame_main/) contains room transitions, object interactions, and the HUD.
+- [`Godot/scenes/rooms/`](Godot/scenes/rooms/) contains the station, its puzzles, and the minigames.
+- [`Godot/translations.csv`](Godot/translations.csv) contains the English and German game text.
+
+## Differences from the Steam release
+
+- Jerrick uses a single still pose from the openly licensed Cats Rework sprite sheet. His puzzle and interactions work the same way.
+- The intro and areas that shared its soundtrack are silent. Other sounds with restricted or unclear terms were replaced with short synth cues or silence. The original C64 disk-drive recording is included.
+- Cozette replaces Pikzel in the interface and end credits. The intro uses its original Cyber Time font. The GitHub project uses its own save directory and runs directly in Godot.
+
+## Screenshots
+
+These screenshots are from the original release.
+
+<img src="media/moon-cave.png" width="48%" alt="A moon cave with a retro computer terminal"> <img src="media/asteroid-flight.png" width="48%" alt="A shuttle dodges asteroids in a flight minigame">
+
+## License
+
+The game code by René Ruppert is available under the [MIT License](LICENSE). Original creative assets by René Ruppert are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [third-party notices](THIRD_PARTY_NOTICES.md) for individual credits and license terms for bundled third-party material.
