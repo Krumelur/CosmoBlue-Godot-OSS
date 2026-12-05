@@ -36,6 +36,8 @@ The game is available in English and German. Click or tap an object to walk up t
 
 ## Explore the project
 
+I’ve left comments throughout the code to explain why I did things a certain way, especially where there’s a workaround that might look odd at first.
+
 - [`Godot/scenes/ingame_main/`](Godot/scenes/ingame_main/) contains room transitions, object interactions, and the HUD.
 - [`Godot/scenes/rooms/`](Godot/scenes/rooms/) contains the station, its puzzles, and the minigames.
 - [`Godot/translations.csv`](Godot/translations.csv) contains the English and German game text.
