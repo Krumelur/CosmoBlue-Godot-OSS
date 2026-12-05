@@ -1,8 +1,28 @@
 # Cosmo Blue – A Space Odor Mystery
 
-Cosmo Blue is a Commodore 64-inspired isometric adventure by René Ruppert, built in Godot with GDScript. After a wild night out, you wake up aboard Orbital Station E-17 wanting coffee. Something you brought home has gone missing, and your quiet Saturday turns into a race to contain an increasingly smelly emergency before the crew returns on Monday.
+Cosmo Blue is a Commodore 64-inspired isometric adventure built in Godot with GDScript. You can buy the official release on Steam or play it for free in your browser.
 
 [Official Steam release](https://store.steampowered.com/app/4244430/Cosmo_Blue_A_Space_Odor_Mystery/) · [Play in your browser on itch.io](https://krumelursoft.itch.io/cosmo-blue)
+
+I’m sharing the full game so other Godot developers can see how the rooms, puzzles, and interactions fit together, borrow ideas, or just see the hacks that go into making an indie game. :-)
+
+See [Differences from the Steam release](#differences-from-the-steam-release) for the asset changes.
+
+## What you can do with Cosmo Blue
+
+Feel free to dig through the source, use it in a demo, borrow any ideas you find useful, or use my artwork in your own game. Change as much as you like and share or sell your own version. The [licenses](#license) explain the terms for my code and artwork, and the [third-party notices](THIRD_PARTY_NOTICES.md) cover the material I got from others.
+
+Please don’t take the game as it is and re-release it under your own name. If you use something from Cosmo Blue, I’d love a mention in your game’s credits and a short email to [rene.ruppert@gmail.com](mailto:rene.ruppert@gmail.com). I’d be curious to see what you make with it. These are personal requests. The licenses set the requirements.
+
+## From the C64 to Cosmo Blue
+
+My first computer was a Commodore 64, which arrived in 1986 when I was about ten years old. I spent hours with it, but I really started programming on a PC XT with CGA graphics that my grandfather gave me for Christmas. I started with BASIC, learned Turbo Pascal at school, and wrote small games in the early 1990s. Seeing 256 colors on VGA for the first time felt like a huge leap.
+
+I kept coming back to the chunky pixels of the games I grew up with. After tinkering with Godot, I started building an isometric adventure around 2020 that felt like it could have existed on the C64. Five years later, I finished it in December 2025.
+
+## The game's story
+
+After a wild night out with the crew of Orbital Station E-17, you wake up at home craving coffee. Something you brought home has gone missing, and your quiet Saturday turns into a race to contain an increasingly smelly emergency before the crew returns on Monday.
 
 ![Isometric room aboard Orbital Station E-17](media/orbital-station.png)
 
@@ -10,15 +30,9 @@ Cosmo Blue is a Commodore 64-inspired isometric adventure by René Ruppert, buil
 
 1. Clone or download this repository.
 2. In the [Godot](https://godotengine.org/download/) Project Manager, choose **Import** and select `Godot/project.godot`. Use **Godot 4.7**. The project was checked with 4.7.2.
-3. Wait for the first import to finish, then press **F5**.
+3. Wait for the first import to finish, then click **Run Project** in the Godot editor.
 
 The game is available in English and German. Click or tap an object to walk up to it, then use an action icon or an inventory item to interact with it. The minigames explain their own controls. If you get stuck, see the spoiler-filled walkthrough in [English](Godot/Walkthrough_en.md) or [German](Godot/Walkthrough_de.md).
-
-## From the C64 to Cosmo Blue
-
-My first computer was a Commodore 64, which arrived in 1986 when I was about ten. I spent hours with it, but I really started programming on a PC XT with CGA graphics that my grandfather gave me for Christmas. I started with BASIC, learned Turbo Pascal at school, and wrote small games in the early 1990s. Seeing 256 colors on VGA for the first time felt like a huge leap.
-
-I kept coming back to the chunky pixels of the games I grew up with. After tinkering with Godot, I started building an isometric adventure around 2020 that felt like it could have existed on the C64. Five years later, I finished it in December 2025. I’m opening the project so other Godot developers can see how the rooms, puzzles, and interactions fit together and borrow ideas for their own games.
 
 ## Explore the project
 
@@ -29,7 +43,7 @@ I kept coming back to the chunky pixels of the games I grew up with. After tinke
 ## Differences from the Steam release
 
 - Jerrick uses a single still pose from the openly licensed Cats Rework sprite sheet. His puzzle and interactions work the same way.
-- The intro and areas that shared its soundtrack are silent. Other sounds with restricted or unclear terms were replaced with short synth cues or silence. The original C64 disk-drive recording is included.
+- The original music track is omitted from the intro and the areas that used it. Sound effects with restricted or unclear terms were replaced with short synth cues or silence. The original C64 disk-drive recording is included.
 - Cozette replaces Pikzel in the interface and end credits. The intro uses its original Cyber Time font. The GitHub project uses its own save directory and runs directly in Godot.
 
 ## Screenshots
