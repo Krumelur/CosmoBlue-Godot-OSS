@@ -32,7 +32,11 @@ After a wild night out with the crew of Orbital Station E-17, you wake up at hom
 2. In the [Godot](https://godotengine.org/download/) Project Manager, choose **Import** and select `Godot/project.godot`. Use **Godot 4.7**. The project was checked with 4.7.2.
 3. Wait for the first import to finish, then click **Run Project** in the Godot editor.
 
-The game is available in English and German. Click or tap an object to walk up to it, then use an action icon or an inventory item to interact with it. The minigames explain their own controls. If you get stuck, see the spoiler-filled walkthrough in [English](Godot/Walkthrough_en.md) or [German](Godot/Walkthrough_de.md).
+The Source Edition is at version **1.2.0** and is available in English and German. With nothing selected, click or tap an object to walk over and look at it; click an open doorway to go through. To use something, select the hand or an inventory item before clicking the target. A double-click uses an object when nothing is selected. Right-click cancels a selected action, and you can choose a new target while walking. Point at an inventory item to preview its name; a yellow outline marks the selection.
+
+Clicks in dialogue only reveal or advance text. They do not trigger actions in the room. The minigames explain their own controls. If you get stuck, see the spoiler-filled walkthrough in [English](Godot/Walkthrough_en.md) or [German](Godot/Walkthrough_de.md).
+
+Public Source Edition changes are recorded in the [1.1.5](release-notes/v1.1.5.md) and [1.2.0](release-notes/v1.2.0.md) release notes.
 
 ## Explore the project
 
