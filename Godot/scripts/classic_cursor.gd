@@ -1,5 +1,7 @@
 extends CanvasLayer
 
+const CURSOR_TEXTURE := preload("res://assets/mouse_cursor.png")
+
 var pointer := Sprite2D.new()
 var _blank_cursor : ImageTexture
 var _using_mouse := true
@@ -32,25 +34,8 @@ func _ready() -> void:
 	_update_pointer()
 
 func _make_cursor_texture() -> ImageTexture:
-	var image := Image.create_empty(49, 49, false, Image.FORMAT_RGBA8)
-	var black := Color.BLACK
-	var white := Color.WHITE
-	for y in range(21):
-		for x in range(23, 26):
-			image.set_pixel(x, y, black)
-		image.set_pixel(24, y, white)
-	for y in range(28, 49):
-		for x in range(23, 26):
-			image.set_pixel(x, y, black)
-		image.set_pixel(24, y, white)
-	for x in range(21):
-		for y in range(23, 26):
-			image.set_pixel(x, y, black)
-		image.set_pixel(x, 24, white)
-	for x in range(28, 49):
-		for y in range(23, 26):
-			image.set_pixel(x, y, black)
-		image.set_pixel(x, 24, white)
+	var image := CURSOR_TEXTURE.get_image()
+	image.resize(17, 17, Image.INTERPOLATE_NEAREST)
 	return ImageTexture.create_from_image(image)
 
 ## Changes both pointers together when the crosshair should appear or disappear.
