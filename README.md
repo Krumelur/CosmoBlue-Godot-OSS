@@ -4,7 +4,7 @@ Cosmo Blue is a Commodore 64-inspired isometric adventure built in Godot with GD
 
 [Official Steam release](https://store.steampowered.com/app/4244430/Cosmo_Blue_A_Space_Odor_Mystery/)
 
-Despite the game being _inspired_ by the good old Commodore breadbin, it did not run on a C64 ever. This changed in 2026 when I started an AI-assisted port back to the retro machine - and what can I say? It works! You can find the C64 version here:
+Despite the game being _inspired_ by the good old Commodore breadbin, it did not run on a C64 ever (after all, we're using "high-res" graphics here at 320x200 while the C64 supports half of it at 160x200! :-)). This changed in 2026 when I started an AI-assisted port back to the retro machine - and what can I say? It works! You can find the C64 version here:
 
 [Cosmo Blue C64 Version](https://github.com/Krumelur/CosmoBlue-C64)
 
