@@ -17,10 +17,10 @@ func _ready() -> void:
 
 	# A sprite never intercepts UI clicks. An integer offset centers the aiming gap.
 	layer = 100
-	pointer.texture = _make_cursor_texture()
+	pointer.texture = CURSOR_TEXTURE
 	pointer.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
 	pointer.centered = false
-	pointer.offset = -(pointer.texture.get_size() / 2.0).floor()
+	pointer.offset = -(CURSOR_TEXTURE.get_size() / 2.0).floor()
 	_using_mouse = OS.has_feature("macos") or not DisplayServer.is_touchscreen_available()
 	pointer.hide()
 	get_window().mouse_exited.connect(_set_pointer_visible.bind(false))
@@ -33,10 +33,6 @@ func _ready() -> void:
 		Input.mouse_mode = Input.MOUSE_MODE_HIDDEN
 	_update_pointer()
 
-func _make_cursor_texture() -> ImageTexture:
-	var image := CURSOR_TEXTURE.get_image()
-	image.resize(17, 17, Image.INTERPOLATE_NEAREST)
-	return ImageTexture.create_from_image(image)
 
 ## Changes both pointers together when the crosshair should appear or disappear.
 func _set_pointer_visible(show_crosshair : bool) -> void:
